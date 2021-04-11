@@ -1,1 +1,1 @@
-[[Home.md]]
+[Home](../Home.md)
