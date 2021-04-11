@@ -1,1 +1,1 @@
-[[Home]]
+[[Home]] | [Discord Server](https://discord.gg/EVGzfdP)
