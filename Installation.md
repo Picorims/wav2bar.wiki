@@ -24,7 +24,7 @@ Note: This method is more complex than the others. It is recommended that you ha
 - Install NodeJS on your computer (It will install npm too).
 - Clone the git repository (you can also use GitHub's download button). Note that Git LFS is used too. Git LFS files should be packaged together with the archive download.
 - Linux/Mac specific:
-    - Reinstall the same version of Electron in your repository, the repository contains a Windows 64bit version of it. And running the app as is has a high chance to crash.
-- download FFmpeg for your operating system.
+    - Reinstall node modules. The node modules shipped by default are for Windows 64bit. It is required for Electron in particular to work properly!
+- Download FFmpeg for your operating system.
 - Open the repository folder in a prompt and run `npm start`.
 - configure FFmpeg path in the app settings (otherwise export won't work!).
